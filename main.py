@@ -7,7 +7,7 @@ from pathlib import Path
 
 ENTRY = """Midnight Chili-Peanut Noodles — serves 1, 8 minutes, one pot
 You need: 1 instant noodle block (85 g), 1 egg, 1 Tbsp peanut butter, 2 tsp soy sauce, 1 tsp any vinegar, 1 tsp sugar, 1 tsp chili crisp or 1/2 tsp chili flakes.
-1. Boil 600 ml water; egg in, keep boiling 6 minutes for a jammy yolk.
+1. Boil 600 ml water on high; egg in, keep at a lively boil 6 minutes for a jammy yolk — set a timer.
 2. Meanwhile whisk peanut butter, soy, vinegar, sugar and chili in your bowl.
 3. At minute 3, add noodles to same pot; cook 3 minutes, loosening strands.
 4. Before draining, scoop out 2 Tbsp noodle water. Whisk into sauce 1 Tbsp at a time until glossy and pourable.
